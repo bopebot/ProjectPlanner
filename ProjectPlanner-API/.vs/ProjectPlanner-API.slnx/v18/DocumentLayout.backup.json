@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Bobo\\Desktop\\Projects\\Todo-FullStack\\ProjectPlanner-API\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DA53FBCF-24A3-416A-9C3E-41A84E2D5904}|ProjectPlanner-API\\ProjectPlanner-API.csproj|c:\\users\\bobo\\desktop\\projects\\todo-fullstack\\projectplanner-api\\projectplanner-api\\infrastructure\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA53FBCF-24A3-416A-9C3E-41A84E2D5904}|ProjectPlanner-API\\ProjectPlanner-API.csproj|solutionrelative:projectplanner-api\\infrastructure\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA53FBCF-24A3-416A-9C3E-41A84E2D5904}|ProjectPlanner-API\\ProjectPlanner-API.csproj|c:\\users\\bobo\\desktop\\projects\\todo-fullstack\\projectplanner-api\\projectplanner-api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA53FBCF-24A3-416A-9C3E-41A84E2D5904}|ProjectPlanner-API\\ProjectPlanner-API.csproj|solutionrelative:projectplanner-api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Bobo\\Desktop\\Projects\\Todo-FullStack\\ProjectPlanner-API\\ProjectPlanner-API\\Infrastructure\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "ProjectPlanner-API\\Infrastructure\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\Bobo\\Desktop\\Projects\\Todo-FullStack\\ProjectPlanner-API\\ProjectPlanner-API\\Infrastructure\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "ProjectPlanner-API\\Infrastructure\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T23:06:34.28Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Bobo\\Desktop\\Projects\\Todo-FullStack\\ProjectPlanner-API\\ProjectPlanner-API\\Program.cs",
+              "RelativeDocumentMoniker": "ProjectPlanner-API\\Program.cs",
+              "ToolTip": "C:\\Users\\Bobo\\Desktop\\Projects\\Todo-FullStack\\ProjectPlanner-API\\ProjectPlanner-API\\Program.cs",
+              "RelativeToolTip": "ProjectPlanner-API\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T23:00:14.242Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+bin/
+obj/
+
+*.user
+*.suo
+.vs/
+
+appsettings.Development.json
+appsettings.Local.json
+*.env
+
+
+*.db
+*.db-shm
+*.db-wal
+
+# Publish output
+publish/
